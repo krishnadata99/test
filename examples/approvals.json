@@ -1,0 +1,17 @@
+{
+  "impl-schema": {
+    "approved": true,
+    "approver": "release-engineering",
+    "note": "Contract change reviewed; additive only, no breaking field removals."
+  },
+  "release-readiness": {
+    "approved": true,
+    "approver": "engineering-manager",
+    "note": "Evidence package reviewed: tests green, no high/critical findings, residual risks accepted."
+  },
+  "impl-url-screening": {
+    "approved": true,
+    "approver": "security-engineering",
+    "note": "Screening control verification approved."
+  }
+}

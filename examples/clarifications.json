@@ -1,0 +1,9 @@
+{
+  "What does 'safe' cover -- malicious targets, abuse, or content policy?": "Block targets on a known-phishing/malware blocklist and reject non-http(s) schemes and private-network addresses. Content policy is out of scope for this iteration.",
+  "What abuse classes, and what is the enforcement action?": "Bulk automated link creation from a single client. Enforce with a per-client rate limit returning 429 and a Retry-After header.",
+  "What throughput and data volume must this sustain, and over what horizon?": "500 redirects/second and 50 creates/second sustained; 50 million links over two years.",
+  "What is the latency target (p50/p95) and at what request rate?": "Redirect p50 under 20ms and p95 under 80ms at 500 rps.",
+  "What is the hard deadline?": "End of the current quarter; scope may be cut but the safety controls may not.",
+  "Better than what baseline, measured how?": "Baseline is today's service with no screening and no throttling: zero malicious targets blocked and unbounded creates per client. Success is measured as blocked-target count and 429 rate under a synthetic abuse test.",
+  "No measurable acceptance criteria were provided. What defines done?": "Malicious-target screening and rate limiting are both verified by automated behavioural tests, and the API reference documents the new 422 and 429 responses."
+}
